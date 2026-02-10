@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class=" bg-[#412567]">
+    <!-- banner section  -->
+
+    <section class=" max-w-full lg:ml-50 lg:mr-50 ">
+        <div class="shadow-md px-6 py-4">
+            <div class="flex items-center justify-between">
+
+                <!-- Left Button -->
+                <div>
+                    <div class="text-3xl text-white font-bold text-blue-600">
+                        Tech<span class=" text-color">Wave</span>
+                    </div>
+                </div>
+
+                <!-- Middle Links (Desktop) -->
+                <ul class="hidden md:flex space-x-8 font-medium text-white">
+                    <li><a href="#" class="nav-item">About</a></li>
+                    <li><a href="#" class="nav-item">Episodes</a></li>
+                    <li><a href="#" class="nav-item">Host</a></li>
+                </ul>
+
+                <!-- Right Company Name -->
+
+                <button class=" hidden md:flex text-white px-4 py-2 rounded-full hover:bg-blue-700 bg-gradient-to-r from-yellow-500 via-pink-500 to-purple-500 hover:scale-[1.25]">
+                    <div class="flex justify-center items-center gap-2">
+                        <div>
+                            Subscribe
+                        </div>
+                        <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                            stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M5 12h14M13 5l7 7-7 7" />
+                        </svg>
+                    </div>
+                </button>
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden">
+                    <button onclick="toggleMenu()">
+                        ☰
+                    </button>
+                </div>
+
+            </div>
+
+            <!-- Mobile Menu -->
+            <div id="mobileMenu" class="hidden mt-4 md:hidden text-center">
+                <a class="block py-2" href="#">About</a>
+                <a class="block py-2" href="#">Episodes</a>
+                <a class="block py-2" href="#">Host</a>
+                <button class="bg-blue-600  text-white px-4 py-2 rounded hover:bg-blue-700">
+                    Subscribe
+                </button>
+            </div>
+
+        </div>
+
+        <script>
+            function toggleMenu() {
+                document.getElementById("mobileMenu").classList.toggle("hidden");
+            }
+        </script>
+
+    </section>
+</body>
+
+</html>
